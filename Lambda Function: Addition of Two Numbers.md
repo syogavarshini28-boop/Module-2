@@ -1,5 +1,5 @@
 # 3. Lambda Function in Python: Addition of Two Numbers
-## NAME: S.YOGAVRSHINI
+## NAME: S.YOGAVARSHINI
 ## REF NO: 26017818
 
 ## 🎯 Aim
