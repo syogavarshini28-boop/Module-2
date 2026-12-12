@@ -1,4 +1,6 @@
-## Loops in Python: Palindrome Number Checker
+## 5. Loops in Python: Palindrome Number Checker
+## NAME: S.YOGAVARSHINI
+## REF NO: 26017818
 
 ## 🎯 Aim
 To write a Python program that checks whether a given number is a **palindrome** using loops.
@@ -16,7 +18,21 @@ To write a Python program that checks whether a given number is a **palindrome**
    - Else, print that it is not a palindrome.
 
 ## 🧾 Program
-Add code Here
+```
+num = int(input("Enter a number: "))
+temp = num
+rev = 0
+while temp > 0:
+    rev = (10 * rev) + (temp % 10)
+    temp = temp // 10
+if rev == num:
+    print("The number is a palindrome.")
+else:
+    print("The number is not a palindrome.")
+```
 ## Output
+<img width="666" height="648" alt="Screenshot 2026-12-12 144020" src="https://github.com/user-attachments/assets/ae87018d-7977-442e-8170-125b1b9a28da" />
+<img width="742" height="690" alt="Screenshot 2026-12-12 144156" src="https://github.com/user-attachments/assets/93fa53a0-1f78-4fa0-ba31-355d9828450c" />
 
 ## Result
+Successfully wrote a Python program that checks whether a given number is a palindrome using loops.
